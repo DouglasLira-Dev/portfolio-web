@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Douglas Lira</title>
+</head>
+<body>
+    <!-- Título -->
+    <header class="header">
+        <div class="header-container">
+            <!-- Logo -->
+            <a href="#inicio" class="logo" aria-label="Voltar ao ínicio"> <!-- Link para o inicio da página -->
+                <span class="logo-text">Douglas Lira</span> <!-- Texto do logo -->
+                <span>Desenvolvedor de Software<span class="logo-destaque">& Analista de Sistemas </span></span> <!-- Descrição do logo -->
+            </a>
+
+            <!-- Menu de navegação -->
+            <nav class="nav-menu" id="nav-menu" aria-label="Menu de navegação">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#sobre" class="nav-link">Sobre</a></li>
+                    <li class="nav-item"><a href="#projetos" class="nav-link">Projetos</a></li>
+                    <li class="nav-item"><a href="#stack" class="nav-link">Stack</a></li>
+                    <li class="nav-item"><a href="#habilidades" class="nav-link">Habilidades</a></li>
+                    <li class="nav-item"><a href="#idiomas" class="nav-link">Idiomas</a></li>
+                    <li class="nav-item"><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+
+            <!-- ações utilitárias  e CTA -->
+            <div class="header-actions">
+                <!-- Botão de contato -->
+                <a href="#contato" class="btn btn-primary" aria-label="Entre em contato">Entre em contato</a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu de navegação">
+                    <span class="menu-icon"></span>
+                </button>
+
+                <!-- Botão de alternar tema -->
+                <button type="button" class="btn-icon" id="theme-toggle" aria-label="Alternar tema claro/escuro" title="Alternar tema">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+                    </svg>
+                </button>
+
+                <!-- botão de alterar idioma -->
+                <button type="button" class="btn-icon" id="language-toggle" aria-label="Alternar idioma" title="Alternar idioma">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 3a9 9 0 1 0 9 9 9 9 0 0 0-9-9Z"/>
+                        <path d="M2.05 12H21.95"/>
+                        <path d="M12 2.05V21.95"/>
+                    </svg>
+                </button>
+
+                <!-- Botão de Chamada de ação -->
+                <a href="#contato" class="btn-cta">Falar comigo</a>
+
+                <!-- Botão Menu Mobile (hamburguer) -->
+                <button type="button" class="btn-mobile" id="mobile-toggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="nav-menu">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="3" y1="12" x2="21" y2="12"/>
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main id="inicio">
+
+        <!-- Hero section -->
+        <section class="hero" aria-labelledby="hero-titulo">
+            <p class="hero-badge">Disponível para oportunidades</p>
+            <h1 id="hero-titulo">Olá, eu sou Douglas Lira</h1>
+            <p class="hero-subtitulo">Desenvolvedor de Software &amp; Entusiasta de Segurança da Informação.</p>
+            <p class="hero-descricao">Construo aplicações web funcionais e seguras, automações e integrações, sempre buscando entregar soluções de alta qualidade.</p>
+
+            <div class="hero-acoes">
+                <a href="#projetos" class="btn-primario">Ver Projetos</a>
+                <a href="curriculo.pdf" download class="btn-secundario">Baixar Currículo</a>
+            </div>
+
+            <ul class="hero-links" aria-label="Redes e links diretos">
+                <li><a href="https://linkedin.com/in/dev-douglas-lira" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a></li>
+                <li><a href="https://github.com/DouglasLira-Dev" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a></li>
+                <li><a href="mailto:douglasliradafonseca.ds@gmail.com" aria-label="E-mail">Email</a></li>
+            </ul>
+        </section>
+
+        
+    </main>
+
+</body>
+</html>
